@@ -1,0 +1,62 @@
+.header {
+  color: #fff;
+  background: var(--color-header);
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 18px 16px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  &__subtitle {
+    margin: 4px 0 0;
+    font-size: 0.88rem;
+    opacity: 0.85;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 999px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    &--active {
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.28);
+    }
+  }
+
+  &__badge {
+    min-width: 20px;
+    padding: 0 6px;
+    font-size: 0.75rem;
+    line-height: 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+  }
+}
