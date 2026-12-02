@@ -1,0 +1,54 @@
+.add-to-playlist {
+  &__track {
+    margin: 0 0 12px;
+    font-weight: 600;
+  }
+
+  &__empty {
+    margin: 0 0 12px;
+    color: var(--color-muted);
+  }
+
+  &__list {
+    padding: 0;
+    margin: 0 0 12px;
+    list-style: none;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  &__name,
+  &__count {
+    margin: 0;
+  }
+
+  &__count {
+    font-size: 0.8rem;
+    color: var(--color-muted);
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+    border-radius: 8px;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
