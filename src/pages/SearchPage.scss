@@ -1,0 +1,26 @@
+.search-page {
+  &__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__heading {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  &__count {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--color-muted);
+  }
+
+  // Показуємо попередній список, поки вантажаться нові дані
+  &__results--stale {
+    opacity: 0.55;
+    transition: opacity 0.15s;
+  }
+}

@@ -1,0 +1,36 @@
+.playlist-details {
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px;
+    background: var(--color-surface);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  &__description {
+    margin: 6px 0 0;
+    color: var(--color-muted);
+  }
+
+  &__meta {
+    margin: 8px 0 0;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
