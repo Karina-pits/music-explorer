@@ -1,0 +1,12 @@
+.confirm-dialog {
+  &__message {
+    margin: 0 0 16px;
+    color: var(--color-muted);
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+}
