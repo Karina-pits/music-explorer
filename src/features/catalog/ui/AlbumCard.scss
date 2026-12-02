@@ -1,0 +1,25 @@
+.album-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+
+  &__title {
+    margin: 4px 0 0;
+    font-size: 1rem;
+  }
+
+  &__meta {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
+  &__link {
+    font-size: 0.85rem;
+    color: var(--color-primary);
+  }
+}

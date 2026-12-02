@@ -1,0 +1,124 @@
+// Тема через CSS-змінні: dark перемикається атрибутом data-theme на <html>
+:root {
+  color-scheme: light;
+  // Основа палітри: пастельно-жовтий #fffcaf
+  --color-bg: #fffcaf;
+  --color-surface: #fffef0;
+  --color-text: #2f2a05;
+  --color-muted: #6b6420;
+  --color-border: #e6dc7a;
+  --color-primary: #a16207;
+  --color-primary-dark: #854d0e;
+  --color-on-primary: #ffffff;
+  --color-header: #7c5a03;
+  --color-danger: #b91c1c;
+  --color-success: #15803d;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(90, 70, 0, 0.18);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: #1a1700;
+  --color-surface: #262200;
+  --color-text: #fff8c4;
+  --color-muted: #cbc27c;
+  --color-border: #4a4300;
+  --color-primary: #facc15;
+  --color-primary-dark: #eab308;
+  --color-on-primary: #2b2300;
+  --color-header: #3d3300;
+  --color-danger: #f87171;
+  --color-success: #4ade80;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+a {
+  color: var(--color-primary);
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  // місце під фіксований програвач
+  padding: 0 16px 96px;
+
+  &__section {
+    margin-top: 20px;
+  }
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.page-hint {
+  margin: 12px 0 0;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px 14px;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+
+  &--primary {
+    color: var(--color-on-primary);
+    background: var(--color-primary);
+
+    &:hover:not(:disabled) {
+      background: var(--color-primary-dark);
+    }
+  }
+
+  &--secondary {
+    color: var(--color-text);
+    background: var(--color-surface);
+    border-color: var(--color-border);
+
+    &:hover:not(:disabled) {
+      border-color: var(--color-primary);
+    }
+  }
+
+  &--danger {
+    color: var(--color-danger);
+    background: transparent;
+    border-color: var(--color-danger);
+
+    &:hover:not(:disabled) {
+      color: var(--color-bg);
+      background: var(--color-danger);
+    }
+  }
+
+  &--small {
+    padding: 4px 10px;
+    font-size: 0.875rem;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

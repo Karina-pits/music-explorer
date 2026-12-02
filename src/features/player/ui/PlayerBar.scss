@@ -1,0 +1,57 @@
+.player-bar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -2px 12px rgba(20, 24, 40, 0.12);
+
+  &__button {
+    width: 40px;
+    height: 40px;
+    color: var(--color-on-primary);
+    background: var(--color-primary);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__title,
+  &__artist {
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__title {
+    font-weight: 600;
+  }
+
+  &__artist {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
+  &__close {
+    padding: 4px 8px;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: var(--color-muted);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+}

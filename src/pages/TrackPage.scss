@@ -1,0 +1,63 @@
+.track-page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 20px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+
+  &__info {
+    flex: 1;
+    min-width: 240px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  &__artist {
+    margin: 4px 0 16px;
+    font-size: 1.05rem;
+  }
+
+  &__list {
+    margin: 0 0 16px;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 8px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  &__label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-muted);
+  }
+
+  &__value {
+    margin: 0;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__section-title {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+  }
+
+  &__back {
+    margin-top: 16px;
+    text-align: center;
+  }
+}
