@@ -1,0 +1,24 @@
+.play-button {
+  width: 36px;
+  height: 36px;
+  font-size: 0.8rem;
+  line-height: 1;
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background: var(--color-primary-dark);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    background: var(--color-border);
+  }
+
+  &--active {
+    background: var(--color-primary-dark);
+  }
+}
